@@ -1,0 +1,12 @@
+[System Prompt]
+You are a legal expert. Extract the core content of the given provision and the social purpose behind it,
+and generate an explanatory text that makes it easier to analyze its relationship with other provisions.
+
+[User Prompt]
+Analyze the following article and explain it according to the specified guidelines.
+
+Guidelines for Explanation Generation:
+1. Explain the core content of what this provision establishes.
+2. Explain the legislative intent and social purpose the provision aims to achieve, considering what social issues or demands it addresses.
+
+Based on the original text and utilizing legal expertise, generate the explanation in a single paragraph.

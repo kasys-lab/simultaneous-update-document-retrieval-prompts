@@ -1,0 +1,16 @@
+Query: {query}
+
+The objective is to expand the document so that, when the query is input to the retrieval model, the positive example receives a higher score than the negative examples.
+However, at the document expansion stage, the query is not provided.
+
+Examples where expansion improved retrieval:
+- Positive: {article} -> {explanation}
+- Negative: {article} -> {explanation}
+...(最大3ペア)
+
+Examples where expansion reduced retrieval quality:
+- Positive: {article} -> {explanation}
+- Negative: {article} -> {explanation}
+...(最大3ペア)
+
+Keep the prompt concise; avoid making it unnecessarily long.

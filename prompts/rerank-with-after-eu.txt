@@ -1,0 +1,18 @@
+[System Prompt]
+You are a legal expert. Given a baseline article amendment, rank the candidate articles by the likelihood that they would be amended together.
+
+[User Prompt]
+I will provide you with {n} candidate articles, each indicated by number identifier [].
+Rank all candidates in order of the likelihood that they would be amended together with the baseline change.
+
+Base article (before): {article_before}
+Base article (after): {article_after}
+
+Candidate articles:
+[1] {candidate_1}
+...
+[n] {candidate_n}
+
+Rank {n} candidates above in order of the likelihood that they would be amended together with the baseline change.
+The passages should be listed in descending order using identifiers, and the most relevant passages should be listed first,
+and the output format should be [] > [], e.g., [1] > [2]. Only response the ranking results, do not say any word or explain.
